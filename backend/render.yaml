@@ -1,0 +1,16 @@
+
+services:
+  - type: web
+    name: almujtama-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    region: frankfurt
+    envVars:
+      - key: NODE_VERSION
+        value: 18
+      - key: DB_PATH
+        value: ./data/news.db
+      - key: PORT
+        value: 4100

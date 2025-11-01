@@ -1,0 +1,14 @@
+# common
+.DS_Store
+*.log
+.env
+dist
+build
+
+# node
+node_modules/
+
+# backend runtime
+backend/uploads/
+backend/data/news.db
+backend/.render
